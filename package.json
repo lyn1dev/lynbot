@@ -1,0 +1,21 @@
+{
+  "name": "lynbot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bot.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test context.test.ts access.test.ts fallback.test.ts net.test.ts t3-http.test.ts model-pin.test.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "puppeteer-core": "^26.1.0"
+  }
+}

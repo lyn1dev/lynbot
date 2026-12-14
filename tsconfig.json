@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["bot.ts", "privacy.ts", "context.ts", "context.test.ts", "fallback.ts", "fallback.test.ts", "net.ts", "net.test.ts", "t3-http.ts", "t3-http.test.ts", "model-pin.ts", "model-pin.test.ts", "tools/*.ts"]
+}

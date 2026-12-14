@@ -1,0 +1,9 @@
+.env
+node_modules/
+*.log
+.bot-state.json
+.discord-inbox/
+scratch/
+.whitelist.json
+.t3-session.json
+.model-pin.json
